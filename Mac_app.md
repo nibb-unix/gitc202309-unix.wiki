@@ -63,7 +63,8 @@ DLしたファイルは、展開したあと、実行形式のファイルを適
 
 ```
 cd ~/Downloads
-cp sratoolkit.3.0.2-mac64/bin/* ~/bin/
+mkdir ~/bin
+cp sratoolkit.3.0.6-mac64/bin/* ~/bin/
 ```
 SRAtoolkit の実行には、１回だけ　vdb-config の実行が必要です。
 ```
