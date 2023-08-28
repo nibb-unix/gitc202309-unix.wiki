@@ -38,7 +38,7 @@ brew install emacs
 brew install python3
 ```
 
-6. python3 と pip3 がインストールされたか確認、Python 3.8.1、pip 20.0.2... 等と出ればOK
+6. python3 と pip3 がインストールされたか確認、Python 3.9.6、pip 21.2.4... 等と出ればOK
 
 ```
 python3 -V
