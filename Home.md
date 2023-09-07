@@ -24,7 +24,7 @@
 
 カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 #### 9/14分
-* [[演習環境への移動|]] (1日目開始前までに必ず目を通してください。)
+* [[演習環境への移動|]] (聴講生の方は1日目開始前までに必ず目を通してください。)
 * [[UNIX基本コマンド|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/1_unix.pdf]]
 * [[R入門|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/2_R.pdf]]
 * [[統計学入門|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/3_statistics.pdf]]
