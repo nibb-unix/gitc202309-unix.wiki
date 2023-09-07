@@ -24,17 +24,17 @@
 
 カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 #### 9/14分
-* [[ゲノムインフォマティクス・トレーニングコース概要|]]
-* [[UNIX基本コマンド|]]
-* [[R入門|]]
-* [[統計学入門|]]
+* [[演習環境への移動|]] (1日目開始前までに必ず目を通してください。)
+* [[UNIX基本コマンド|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/1_unix.pdf]]
+* [[R入門|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/2_R.pdf]]
+* [[統計学入門|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/3_statistics.pdf]]
 
 #### 9/15分
-* [[NGS基本データフォーマット|]]
-* [[クオリティコントロールとNGS基本ツール|]]
-* [[エディタとスクリプト|]]
-* [[AI解析入門|]]
-* [[UNIXによるテキストファイル処理|]]
+* [[NGS基本データフォーマット|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/4_format.pdf]]
+* [[クオリティコントロールとNGS基本ツール|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/5_ngs.pdf]]
+* [[エディタとスクリプト|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/6_editor.pdf]]
+* [[AI解析入門|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/7_AI.pdf]]
+* [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/8_text.pdf]]
 * [[おわりに|]]
 
 #### 講義資料補足
