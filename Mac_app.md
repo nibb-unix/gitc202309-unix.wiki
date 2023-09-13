@@ -61,11 +61,29 @@ https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software<br>
 DLしたファイルは、展開したあと、実行形式のファイルを適当な場所に置きます。
 以下は ~/bin/に置いた例を示します。
 
+「ダウンロード」フォルダにダウンロードして解凍した場合
 ```
 cd ~/Downloads
-mkdir ~/bin
-cp sratoolkit.3.0.6-mac64/bin/* ~/bin/
 ```
+「デスクトップ」にダウンロードして解凍た場合
+```
+cd ~/Desktop
+```
+
+続き：
+```
+mkdir ~/bin
+cp sratoolkit.3.0.7-mac64/bin/* ~/bin/
+```
+
+新しいOSではこのままでは実行できません。システム設定の変更が必要です。
+
+システム環境設定 - セキュリティとプライバシー - プライバシー - デベロッパツール
+
+「下のアプリケーションにシステムのセキュリティポリシーに準拠していないソフトウェアをローカルで実行することを許可」
+
+ターミナル.app にチェック
+ 
 SRAtoolkit の実行には、１回だけ　vdb-config の実行が必要です。
 ```
 ~/bin/vdb-config --interactive
