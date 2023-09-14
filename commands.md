@@ -32,4 +32,5 @@
 |暗号化された通信経路で別のマシンにログイン|**ssh**|Secure SHell|ssh _username@hostname_|
 |暗号化された通信経路で別のマシンにファイルコピー|**scp**|Secure CoPy|scp _file1_ _username@hostname:file2_|
 |ウェブサーバからファイルを取得|**curl**|Client for URLs|curl _url_|
+|ウェブサーバからファイルを取得|**wget**|WWW GET|wget _url_|
 |gitで管理されたリポジトリの取得|**git**|git|git clone _url_|
