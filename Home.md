@@ -63,8 +63,8 @@
 * [[Errata|Errata]]
 
 ## アンケート
-* [受講生の方]()
-* [聴講生の方]()
+* [受講生の方](https://forms.gle/GwKw4ngZpETWB2g39)
+* [聴講生の方](https://forms.gle/HvgCVBbgBpuM8TsU8)
 
 ## Web links
 R
