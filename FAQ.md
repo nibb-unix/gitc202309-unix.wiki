@@ -105,5 +105,5 @@ ls MG_[!mpos]*.fastq
  * 5_NGS ディレクトリをホームディレクトリにコピーし、そこから開いてください。コマンドラインからコピーする場合は
 
 ```
-cp -r ~/Desktop/gitc/5_NGS ~/
+cp -r ~/Desktop/gitc/data/5_NGS ~/
 ```
