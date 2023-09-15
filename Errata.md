@@ -6,6 +6,12 @@
 　誤） cd ~/data/0_intro <br>
 　正） cd ~/gitc/data/0_intro
 
+### 1_unix.pdf
+p59 シェルスクリプト　　（受講生用のみ） <br>
+　誤） もしくは絶対パス /Users/nibb/data/1_unix/bin/testpg<br>
+　正） もしくは絶対パス /home/course00/gitc/data/1_unix/bin/testpg
+
+
 ### 3_statistics.pdf
 
 スライド p71
