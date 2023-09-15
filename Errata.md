@@ -1,4 +1,16 @@
-https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/3_statistics.pdf
-スライド71ページ目の
-（誤）　　誤差
-（正）　　残差
+配布資料のページにあるpdfファイルの修正点です。（随時追記いたします）
+
+### 0_intro
+
+スライド p4： （受講生用のみです。聴講生の方はデスクトップの gitc/ ディレクトリの data/ ディレクトリにアクセスしてください） 
+　誤） cd ~/data/0_intro 
+　正） cd ~/gitc/data/0_intro
+
+### 3_statistics
+
+スライド p71
+
+誤） 誤差
+正） 残差
+
+
