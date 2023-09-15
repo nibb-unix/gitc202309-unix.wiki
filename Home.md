@@ -34,7 +34,7 @@
 * [[NGS基本データフォーマット|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/4_format.pdf]]
 * [[クオリティコントロールとNGS基本ツール|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/5_ngs.pdf]]
 * [[エディタとスクリプト|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/6_editor.pdf]]
-* [[AI解析入門|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/7_AI.pdf]]
+* [[AI解析入門|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/7_AI.pdf]] (サンプルデータ内の.ipynbに一部修正があります。Errata参照)
 * [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/8_text.pdf]]
 * [[おわりに|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/9_closing.pdf]]
 
