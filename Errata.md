@@ -20,3 +20,9 @@ p59 シェルスクリプト　　（受講生用のみ） <br>
 正） 残差
 
 
+### ch08_eijwat_230529
+
+RESULTS
+
+誤） qz_mu, qz_logvar = vae_exp.model.enc_z(x) # 学習後のエンコーダから平均と分散を得る <br>
+正） qz_mu, qz_logvar = vae_exp.model.to('cpu').enc_z(x) # 学習後のエンコーダから平均と分散を得る
