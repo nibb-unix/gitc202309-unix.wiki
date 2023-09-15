@@ -36,7 +36,7 @@
 * [[エディタとスクリプト|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/6_editor.pdf]]
 * [[AI解析入門|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/7_AI.pdf]]
 * [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/8_text.pdf]]
-* [[おわりに|]]
+* [[おわりに|https://github.com/nibb-unix/gitc202309-unix/blob/main/textbook/9_closing.pdf]]
 
 #### 講義資料補足
 * [[macOSにおけるhomebrewの使い方|https://github.com/nibb-unix/gitc202309-unix/blob/main/documents/brew.pdf]]
